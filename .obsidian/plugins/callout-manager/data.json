@@ -1,0 +1,49 @@
+{
+  "callouts": {
+    "custom": [
+      "multi-column"
+    ],
+    "settings": {
+      "example": [
+        {
+          "changes": {}
+        }
+      ],
+      "multi-column": [
+        {
+          "changes": {
+            "icon": "lucide-clipboard-list"
+          }
+        }
+      ],
+      "cite": [
+        {
+          "changes": {
+            "icon": "lucide-album"
+          }
+        },
+        {
+          "condition": {
+            "colorScheme": "light"
+          },
+          "changes": {
+            "color": "158, 158, 158"
+          }
+        },
+        {
+          "condition": {
+            "colorScheme": "dark"
+          },
+          "changes": {
+            "color": "158, 158, 158"
+          }
+        }
+      ]
+    }
+  },
+  "calloutDetection": {
+    "obsidian": true,
+    "theme": true,
+    "snippet": true
+  }
+}

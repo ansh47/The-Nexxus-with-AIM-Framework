@@ -1,0 +1,93 @@
+{
+  "collapse-filter": true,
+  "search": "",
+  "showTags": false,
+  "showAttachments": false,
+  "hideUnresolved": false,
+  "showOrphans": true,
+  "collapse-color-groups": true,
+  "colorGroups": [
+    {
+      "query": "tag:#philosophy  ",
+      "color": {
+        "a": 1,
+        "rgb": 14478090
+      }
+    },
+    {
+      "query": "tag:#people",
+      "color": {
+        "a": 1,
+        "rgb": 687513
+      }
+    },
+    {
+      "query": "tag:#CQMYOE  ",
+      "color": {
+        "a": 1,
+        "rgb": 11392604
+      }
+    },
+    {
+      "query": "tag:#13pt9  ",
+      "color": {
+        "a": 1,
+        "rgb": 15967259
+      }
+    },
+    {
+      "query": "tag:#books  ",
+      "color": {
+        "a": 1,
+        "rgb": 765303
+      }
+    },
+    {
+      "query": "tag:#memo  ",
+      "color": {
+        "a": 1,
+        "rgb": 15490979
+      }
+    },
+    {
+      "query": "tag:#statements  ",
+      "color": {
+        "a": 1,
+        "rgb": 14097380
+      }
+    },
+    {
+      "query": "tag:#map  ",
+      "color": {
+        "a": 1,
+        "rgb": 13176086
+      }
+    },
+    {
+      "query": "tag:#logs  ",
+      "color": {
+        "a": 1,
+        "rgb": 1514933
+      }
+    },
+    {
+      "query": "tag:#psychology  ",
+      "color": {
+        "a": 1,
+        "rgb": 8352620
+      }
+    }
+  ],
+  "collapse-display": true,
+  "showArrow": false,
+  "textFadeMultiplier": 0,
+  "nodeSizeMultiplier": 1.02702702702703,
+  "lineSizeMultiplier": 1.00665280665281,
+  "collapse-forces": true,
+  "centerStrength": 0.518713248970312,
+  "repelStrength": 10,
+  "linkStrength": 1,
+  "linkDistance": 250,
+  "scale": 0.4431889544706085,
+  "close": true
+}
